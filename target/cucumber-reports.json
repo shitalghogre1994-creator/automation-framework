@@ -1,0 +1,59 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2026-03-21T08:20:16.431Z",
+        "line": 3,
+        "name": "Demo login test in headed mode",
+        "description": "",
+        "id": "amazon-login-demo;demo-login-test-in-headed-mode",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 19592000000,
+              "status": "passed"
+            },
+            "line": 4,
+            "name": "User is on Amazon homepage",
+            "match": {
+              "location": "com.automation.tests.stepdefinitions.LoginStepDefinitions.userIsOnAmazonHomepage()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "error_message": "java.lang.AssertionError: Login page should be displayed\r\n\tat org.junit.Assert.fail(Assert.java:89)\r\n\tat org.junit.Assert.assertTrue(Assert.java:42)\r\n\tat com.automation.tests.stepdefinitions.LoginStepDefinitions.userNavigatesToLoginPage(LoginStepDefinitions.java:43)\r\n\tat ✽.User navigates to login page(file:///C:/Users/ShitalGhogre/Desktop/Selenium/src/test/resources/features/LoginDemo.feature:5)\r\n",
+              "duration": 6605000000,
+              "status": "failed"
+            },
+            "line": 5,
+            "name": "User navigates to login page",
+            "match": {
+              "location": "com.automation.tests.stepdefinitions.LoginStepDefinitions.userNavigatesToLoginPage()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2000000,
+              "status": "skipped"
+            },
+            "line": 6,
+            "name": "User should see login page displayed",
+            "match": {},
+            "keyword": "Then "
+          }
+        ]
+      }
+    ],
+    "name": "Amazon Login Demo",
+    "description": "",
+    "id": "amazon-login-demo",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/features/LoginDemo.feature",
+    "tags": []
+  }
+]

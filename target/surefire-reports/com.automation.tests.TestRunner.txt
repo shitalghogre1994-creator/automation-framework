@@ -1,0 +1,11 @@
+-------------------------------------------------------------------------------
+Test set: com.automation.tests.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 30.499 sec <<< FAILURE!
+Demo login test in headed mode(Amazon Login Demo)  Time elapsed: 27.517 sec  <<< FAILURE!
+java.lang.AssertionError: Login page should be displayed
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.automation.tests.stepdefinitions.LoginStepDefinitions.userNavigatesToLoginPage(LoginStepDefinitions.java:43)
+	at ?.User navigates to login page(file:///C:/Users/ShitalGhogre/Desktop/Selenium/src/test/resources/features/LoginDemo.feature:5)
+

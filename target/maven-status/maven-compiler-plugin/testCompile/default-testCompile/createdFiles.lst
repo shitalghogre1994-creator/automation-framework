@@ -1,0 +1,7 @@
+com\automation\tests\pageobjects\LoginPage.class
+com\automation\tests\pageobjects\HomePage.class
+com\automation\tests\hooks\Hooks.class
+com\automation\tests\stepdefinitions\LoginStepDefinitions.class
+com\automation\tests\pageobjects\BasePage.class
+com\automation\tests\AppTest.class
+com\automation\tests\TestRunner.class
